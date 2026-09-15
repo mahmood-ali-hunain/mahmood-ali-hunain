@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack & Web3 Developer | Flutter • React.js • Solidity</h3>
 
 <p align="center">
-  Final-year BS Information Technology student.<br/>
+  BS Information Technology Graduate.<br/>
   Building full-stack web, mobile, and decentralized applications.
 </p>
 
@@ -45,7 +45,7 @@
 
 - **[PropChain](https://github.com/mahmood-ali-hunain/PropChain)** — Decentralized real-estate DApp built with Solidity, React.js, Hardhat, and Ethers.js. Features ERC-721 property NFTs, multi-party Escrow contracts via OpenZeppelin, and IPFS decentralized storage.
 
-- **Dairy Farm Management System** — Full-stack mobile application built with Flutter/Dart and a Node.js REST API backend. Covers 11+ API integrations across animal records, milk production, vaccinations, and feed inventory with Admin + Employee portals.
+- **[Dairy Farm Management System](https://github.com/mahmood-ali-hunain/Dairy-Farm-Management-App)** — Full-stack mobile application built with Flutter/Dart and a Node.js REST API backend. Covers 11+ API integrations across animal records, milk production, vaccinations, and feed inventory with Admin + Employee portals.
 
 ---
 
