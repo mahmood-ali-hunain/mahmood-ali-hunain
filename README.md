@@ -57,7 +57,7 @@
 
 ### 🚀 Featured Projects
 
-- **[IdemPipeline](https://github.com/mahmood-ali-hunain/idempipeline)** Backend service built with ASP.NET Core (.NET 10), EF Core, and PostgreSQL that guarantees exactly-once business effects for duplicate-prone events. Implements idempotency keys with PostgreSQL unique-index concurrency control, lease-token-fenced transactional outbox, consumer inbox deduplication, per-aggregate ordering, dead-letter queue with atomic replay, refund validation, API-key multi-tenant security, rate limiting, audit logging, and OpenTelemetry/Prometheus observability. **77 integration and chaos tests passing (v0.1.0).**
+- **[IdemPipeline](https://github.com/mahmood-ali-hunain/idempipeline)** .NET 10 library and sample backend service built with ASP.NET Core, EF Core, and PostgreSQL that guarantees exactly-once business effects for duplicate-prone events. Implements idempotency keys with PostgreSQL unique-index concurrency control, lease-token-fenced transactional outbox, consumer inbox deduplication, per-aggregate ordering, dead-letter queue with atomic replay, refund validation, API-key multi-tenant security, rate limiting, audit logging, and OpenTelemetry/Prometheus observability. **104 integration and chaos tests passing (v0.2.0).**
 
 - **[PropChain](https://github.com/mahmood-ali-hunain/PropChain)** Decentralized real-estate DApp built with Solidity, React.js, Hardhat, and Ethers.js. Features ERC-721 property NFTs, multi-party Escrow contracts via OpenZeppelin, and IPFS decentralized storage.
 
