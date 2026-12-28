@@ -1,14 +1,25 @@
 <h1 align="center">Hi 👋, I'm Hunain</h1>
-<h3 align="center">Full-Stack & Web3 Developer | Flutter • React.js • Solidity</h3>
+<h3 align="center">Software Engineer | .NET • SQL • Backend & ERP | Full-Stack • Web3</h3>
 
 <p align="center">
-  BS Information Technology Graduate.<br/>
-  Building full-stack web, mobile, and decentralized applications.
+  Software Engineer with industry experience building backend services and ERP solutions using .NET and SQL.<br/>
+  Experienced in full-stack web, mobile, and decentralized applications.
 </p>
 
 ---
 
 ### 🔧 Tech Stack
+
+**Backend & Enterprise**
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![ERP Systems](https://img.shields.io/badge/ERP%20Systems-4B5563?style=flat)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat&logo=opentelemetry&logoColor=white)
 
 **Mobile**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
@@ -34,8 +45,11 @@
 **Tools**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-1F2937?style=flat)
 ![MetaMask](https://img.shields.io/badge/MetaMask-E2761B?style=flat&logo=metamask&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
@@ -43,9 +57,11 @@
 
 ### 🚀 Featured Projects
 
+- **[IdemPipeline](https://github.com/mahmood-ali-hunain/idempipeline)** Backend service built with ASP.NET Core (.NET 10), EF Core, and PostgreSQL that guarantees exactly-once business effects for duplicate-prone events. Implements idempotency keys with PostgreSQL unique-index concurrency control, transactional outbox, leased dispatcher (`FOR UPDATE SKIP LOCKED`), consumer inbox deduplication, per-aggregate ordering, dead-letter queue with atomic replay, API-key multi-tenant security, rate limiting, audit logging, and OpenTelemetry/Prometheus observability. Verified with 69 passing integration and chaos tests.
+
 - **[PropChain](https://github.com/mahmood-ali-hunain/PropChain)** Decentralized real-estate DApp built with Solidity, React.js, Hardhat, and Ethers.js. Features ERC-721 property NFTs, multi-party Escrow contracts via OpenZeppelin, and IPFS decentralized storage.
 
-- **[Dairy Farm Management System](https://github.com/mahmood-ali-hunain/Dairy-Farm-Management-App)** Full-stack mobile application built with Flutter and Dart, backed by a Node.js REST API. It integrates 11+ APIs across animal records, milk production, vaccinations, and feed inventory, with separate Admin and Employee portals.
+- **[Dairy Farm Management System](https://github.com/mahmood-ali-hunain/Dairy-Farm-Management-App)** Full-stack mobile application built with Flutter and Dart, backed by a Node.js REST API. Integrates 11+ APIs across animal records, milk production, vaccinations, and feed inventory, with separate Admin and Employee portals.
 
 ---
 
